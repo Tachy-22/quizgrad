@@ -4,11 +4,12 @@ interface ButtonProps {
   label: string;
   variant?: 'primary' | 'secondary';
   onClick?: () => void;
+  classNames?: string
 }
 
-const Button = ({ label, variant = 'primary', onClick }: ButtonProps) => {
+const Button = ({ label, variant = 'primary', onClick ,classNames}: ButtonProps) => {
   // Base styles (Size, Font, Shadow)
-  const baseStyles = "px-[30px] cursor-pointer py-[15px] min-w-[123px] min-h-[64px] font-['Poppins'] text-[20px] font-medium leading-[30px]  transition-all duration-200 hover:shadow-[0px_18px_40px_-12px_#FBE18F] active:scale-95";
+  const baseStyles = " cursor-pointer    font-['Poppins']  font-medium leading-[30px]  transition-all duration-200 hover:shadow-[0px_18px_40px_-12px_#FBE18F] active:scale-95";
 
   // Variant specific styles
   const variants = {
@@ -19,7 +20,7 @@ const Button = ({ label, variant = 'primary', onClick }: ButtonProps) => {
   return (
     <button 
       onClick={onClick}
-      className={`${baseStyles} ${variants[variant]}`}
+      className={`${baseStyles} ${variants[variant]} ${classNames}`}
     >
       {label}
     </button>

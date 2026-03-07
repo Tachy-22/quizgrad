@@ -1,14 +1,16 @@
+import Homepage from "@/componets/Homepage";
+import Navbar from "@/componets/Navbar";
 import Button from "@/componets/ui/Button";
 
 
 
 export default function Home() {
   return (
-    <main className=" items-center justify-center flex h-screen w-screen gap-6" >
-
-      <Button label="sign up"/>
-      <Button label="sign in" variant="secondary"/>
-
+    <main className="h-full flex flex-col w-full " >
+      <Navbar />
+      <Homepage />
     </main>
   );
 }
+
+// /quiz/contacts/page.tsx

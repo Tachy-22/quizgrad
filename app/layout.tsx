@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono, Poppins, Roboto } from "next/font/google";
 import "./globals.css";
+import Navbar from "@/componets/Navbar";
 
 const poppins = Poppins({
   variable: "--font-poppins",
@@ -27,7 +28,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${poppins.variable} ${roboto.variable} antialiased`}
+        className={`${poppins.variable} ${roboto.variable} antialiased h-screen max-h-screen max-w-screen w-full `}
       >
         {children}
       </body>
