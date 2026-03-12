@@ -2,10 +2,11 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono, Poppins, Roboto } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/componets/Navbar";
+import { AuthProvider } from "@/context/AuthContext";
 
 const poppins = Poppins({
   variable: "--font-poppins",
-  weight: ["400","500","600","700","800","900"],
+  weight: ["400", "500", "600", "700", "800", "900"],
   subsets: ["latin"],
 });
 
@@ -30,7 +31,9 @@ export default function RootLayout({
       <body
         className={`${poppins.variable} ${roboto.variable} antialiased h-screen max-h-screen max-w-screen w-full `}
       >
-        {children}
+        <AuthProvider>
+          {children}
+        </AuthProvider>
       </body>
     </html>
   );

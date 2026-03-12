@@ -16,9 +16,9 @@ const Homepage = () => {
         </div>
         <div className=" border-black/50 border-l-2 pl-4 text-quiz-dark-gray ">We help you prepare for exams and quizes </div>
         <div className="  flex flex-col md:flex-row gap-4 md:max-w-[70%">
-          <div className="  w-full">
+          <Link href="/login" className="  w-full">
             <Button label="Start solving" classNames='w-full py-3' />
-          </div>
+          </Link>
           <Link href="#" className="  w-full text-center flex justify-center items-center text-quiz-yellow hover:text-quiz-yellow/70 cursor-pointer ">
             Know more
           </Link >
