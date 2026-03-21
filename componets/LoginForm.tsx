@@ -56,13 +56,13 @@ const LoginForm = () => {
             <div className="h-full w-full flex-1 flex gap-10 mt-16">
                 <Button
                     label={loading ? 'Please wait...' : 'Login'}
-                    classNames='text-sm px-8 py-3'
+                    classNames='text-sm px-8 py-3 text-nowrap'
                     onClick={() => handleSubmit()}
                 />
                 <Button
                     variant='secondary'
                     label={loading ? 'Please wait...' : 'Signup'}
-                    classNames='text-sm px-8 py-3'
+                    classNames='text-sm px-8 py-3 text-nowrap'
                     onClick={() => handleSubmit()}
                 />
             </div>

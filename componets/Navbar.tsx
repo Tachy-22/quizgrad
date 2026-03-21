@@ -31,7 +31,7 @@ const Navbar = () => {
                 <div className="h-full w-full flex-1 flex justify-end items-center gap-4">
                     {user ? (
                         <div className='flex items-center gap-4'>
-                            <span className='text-quiz-dark-gray text-sm font-medium'>{user.email}</span>
+                            {/* <span className='text-quiz-dark-gray text-sm font-medium'>{user.email}</span> */}
                             <Button
                                 variant='secondary'
                                 label='Logout'
